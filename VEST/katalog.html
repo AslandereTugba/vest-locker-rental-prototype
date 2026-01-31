@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="tr">
+    <head>
+        <title>Kiralama</title>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous" />
+        <style>
+            body {
+                font-family: Arial, sans-serif;
+                margin: 0;
+                padding: 0;
+                background-color:#c6d5e3;
+            }
+            .container {
+                width: 100%;
+                max-width: 1200px;
+                margin: 50px auto;
+                padding: 20px;
+                background-color: #fff;
+                border-radius: 5px;
+                box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            }
+            .kart {
+                border: 1px solid #ddd;
+                border-radius: 5px;
+                padding: 10px;
+                box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            }
+            .kart img {
+                width: 100%;
+                border-radius: 5px;
+            }
+            .kart-title {
+                font-size: 18px;
+                margin: 10px 0;
+            }
+            .kart-text {
+                font-size: 14px;
+                margin: 5px 0;
+            }
+            .rent-btn {
+                margin-top: 10px;
+            }
+        </style>
+    </head>
+    <body>
+        <header>
+          <nav style="background-color:#e9bf7f;"
+          class="navbar navbar-expand-sm navbar-light fixed-top" 
+      >
+          <div class="container-fluid">
+              <a class="navbar-brand" href="#"> <img style="height: 70px;" src="img/Travel Trolley Bag Logo.png" alt="Vest"> </a>
+              <button
+                  class="navbar-toggler d-lg-none"
+                  type="button"
+                  data-bs-toggle="collapse"
+                  data-bs-target="#collapsibleNavId"
+                  aria-controls="collapsibleNavId"
+                  aria-expanded="false"
+                  aria-label="Toggle navigation"
+              >
+                  <span class="navbar-toggler-icon"></span>
+              </button>
+              <div class="collapse navbar-collapse" id="collapsibleNavId">
+                  <ul class="navbar-nav ms-auto mt-2 mt-lg-0">
+                  
+                      <li class="nav-item">
+                          <a style="color: #9a0e0e; font-weight: 650;" class="nav-link" href="index.html">Home Page</a>
+                     
+                      <li class="nav-item">
+                              <a style="color:#9a0e0e ; font-weight: 650;" class="nav-link" href="katalog.html">Price List</a>
+                              <li class="nav-item">
+                                  <a style="color: #9a0e0e; font-weight: 650;" class="nav-link" href="payment.html">Payment</a>
+                                  <li class="nav-item">
+                                      <a style="color: #9a0e0e; font-weight: 650;" class="nav-link" href="location.html">Locations</a>
+                                      <li class="nav-item">
+                                          <a style="color: #9a0e0e; font-weight: 650;" class="nav-link" href="contact.html">Contact Us</a>   
+
+                      </li> 
+                      <li class="nav-item">
+                          <a style="color:#1f018a  ; font-weight: 650;" class="btn btn-outline-primary btn-rounded me-2" href="login.html">Log In & Sign Up</a>
+                      </li>
+                      
+                      
+      
+                      
+                  </ul>
+                 
+                  </form>
+              </div>
+          </div>
+      </nav>
+        </header>
+        <main>
+            <div style="margin-top: 130px;" class="container ">
+        
+                <div class="row row-cols-1 row-cols-md-2 row-cols-lg-4 g-4 mt-5">
+                    <div class="col">
+                        <div class="kart h-100">
+                            <img src="img/b.jpg" class="kart-img-top" alt="...">
+                            <div class="kart-body text-center">
+                                <h5 style="color: #9a0e0e;" class="kart-title mt-1">Locker Size: Small</h5>
+                                <p class="kart-text">Dimensions: 80x60x40 cm</p>
+                                <p class="kart-text">Price: 10₺/our</p>
+                                <p class="kart-text">Location: Taksim Square</p>
+                                <button class="btn btn-primary rent-btn" data-price="10">Rent Locker</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="kart h-100">
+                            <img src="img/WhatsApp Image 2024-05-15 at 22.40.40.jpeg" class="kart-img-top" alt="...">
+                            <div class="kart-body text-center">
+                                <h5 style="color: #9a0e0e;" class="kart-title mt-1">Locker Size: Medium</h5>
+                                <p class="kart-text">Dimensions: 100x80x50 cm</p>
+                                <p class="kart-text">Price: 15₺/Hour</p>
+                                <p class="kart-text">Location: Bağdat Avenue</p>
+                                <button class="btn btn-primary rent-btn" data-price="15">Rent Locker</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="kart h-100">
+                            <img src="img/ü.jpg" class="kart-img-top" alt="...">
+                            <div class="kart-body text-center">
+                                <h5 style="color: #9a0e0e;" class="kart-title mt-1">Locker Size: Large</h5>
+                                <p class="kart-text">Dimensions: 120x100x60 cm</p>
+                                <p class="kart-text">Price: 20₺/Hour</p>
+                                <p class="kart-text">Location: Kadıköy Square</p>
+                                <button class="btn btn-primary rent-btn" data-price="20">Rent Locker</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="kart h-100">
+                            <img src="img/d.jpeg" class="kart-img-top" alt="...">
+                            <div class="kart-body text-center">
+                                <h5 style="color: #9a0e0e;" class="kart-title mt-1">Locker Size: Extra Large</h5>
+                                <p class="kart-text">Dimensions: 150x120x80 cm</p>
+                                <p class="kart-text">Price: 25₺/Hour</p>
+                                <p class="kart-text">Location: Levent Metro Station</p>
+                                <button class="btn btn-primary rent-btn" data-price="25">Rent Locker</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="modal fade" id="rentalModal" tabindex="-1" aria-labelledby="rentalModalLabel" aria-hidden="true">
+                <div class="modal-dialog modal-dialog-centered">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h5 class="modal-title" id="rentalModalLabel">Select Rental Duration</h5>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                        </div>
+                        <div class="modal-body">
+                            <form id="rentalForm">
+                                <div class="mb-3">
+                                    <label for="durationSelect" class="form-label">Select Duration:</label>
+                                    <select class="form-select" id="durationSelect" required>
+                                        <option value="2">2 hours</option>
+                                        <option value="4">4 hours</option>
+                                        <option value="6">6 hours</option>
+                                    </select>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="totalPrice" class="form-label">Total Price:</label>
+                                    <input type="text" class="form-control" id="totalPrice" readonly>
+                                </div>
+                            </form>
+                        </div>
+                        <div class="modal-footer">
+                            <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                            <button type="button" class="btn btn-primary" id="confirmRent">Confirm Rental</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+        <footer>
+            <footer class="rounded text-center mt-5 fixed-bottom" style="background-color:#feebc6 ;" id="footer">
+                <div class="footer-logo text-center mt-1"><img width="30px" src="img/Travel Trolley Bag Logo.png" alt=""></div>
+            
+                <div class="copyright text-center">
+                  Designed by Tuğba Aslandere &copy; Copyright <strong><span>VEST</span></strong>. All Rights Reserved
+              </div>
+            </footer>
+        </footer>
+<!-- Bootstrap JavaScript Libraries -->
+<script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.min.js" integrity="sha384-BBtl+eGJRgqQAUMxJ7pMwbEyER4l1g+O15P+16Ep7Q9Q+zqX6gSbd85u4mG4QzX+" crossorigin="anonymous"></script>
+
+<script>
+    document.addEventListener('DOMContentLoaded', function () {
+        const rentButtons = document.querySelectorAll('.rent-btn');
+        const rentalModal = new bootstrap.Modal(document.getElementById('rentalModal'));
+        const durationSelect = document.getElementById('durationSelect');
+        const totalPriceInput = document.getElementById('totalPrice');
+        const confirmRentButton = document.getElementById('confirmRent');
+        let selectedPrice = 0;
+
+        rentButtons.forEach(button => {
+            button.addEventListener('click', () => {
+                selectedPrice = parseInt(button.dataset.price);
+                totalPriceInput.value = selectedPrice * durationSelect.value + " TL";
+                rentalModal.show();
+            });
+        });
+
+        durationSelect.addEventListener('change', () => {
+            totalPriceInput.value = selectedPrice * durationSelect.value + " TL";
+        });
+
+        confirmRentButton.addEventListener('click', () => {
+            alert('Rental confirmed. Redirecting to payment page...');
+            window.location.href = 'payment.html';
+        });
+    });
+</script>

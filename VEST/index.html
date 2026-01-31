@@ -1,0 +1,329 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <title>Title</title>
+        <!-- Required meta tags -->
+        <meta charset="utf-8" />
+        <meta
+            name="viewport"
+            content="width=device-width, initial-scale=1, shrink-to-fit=no"
+        />
+
+        <!-- Bootstrap CSS v5.2.1 -->
+        <link
+            href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+            rel="stylesheet"
+            integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN"
+            crossorigin="anonymous"
+        />
+        <style>
+            @keyframes fadeInUp {
+                0% { opacity: 0; transform: translateY(20px); }
+                100% { opacity: 1; transform: translateY(0); }
+            }
+            @keyframes fadeOutDown {
+                0% { opacity: 1; transform: translateY(0); }
+                100% { opacity: 0; transform: translateY(20px); }
+            }
+            .hero-content .slogan {
+                font-size: 2rem;
+                animation: fadeInUp 3s infinite, fadeOutDown 3s 3s infinite;
+                font-family: 'Courier New', Courier, monospace;
+                text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+                position: absolute;
+            }
+            .hakkimizda-vest {
+            text-align: center;
+            padding: 50px 0;
+            padding-bottom: 150px;
+        }
+        .ozellik {
+            width: 200px;
+            height: 200px;
+            border: 2px solid #333;
+            border-radius: 10px;
+            margin: 20px;
+            display: inline-block;
+            position: relative;
+            overflow: hidden;
+            perspective: 1000px;
+        }
+        .on-yazi, .arka-plan {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color:#8096a9 ;
+            color: #fff;
+            text-align: center;
+            backface-visibility: hidden;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            transition: transform 0.5s;
+        }
+        .arka-plan {
+            transform: rotateY(180deg);
+        }
+        .ozellik:hover .on-yazi {
+            transform: rotateY(180deg);
+        }
+        .ozellik:hover .arka-plan {
+            transform: rotateY(0);
+        }
+        .ozellik h3, .ozellik p {
+            font-size: 1rem;
+            font-weight: normal;
+        }
+        #user-guide {
+    background-color: #d94949;
+    padding: 50px 0;
+    margin-bottom: 150px;
+    text-align: center;
+    background-image: url(img/arkk.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+  }
+
+  .adim {
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 5px;
+    margin-bottom: 20px;
+    opacity: 1;
+    transform: translateY(0);
+
+    text-align: center;
+  }
+
+  .adim::before {
+    content: attr(data-adim);
+    display: block;
+    position: absolute;
+    top: -30px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: #333;
+    color: #fff;
+    padding: 5px 10px;
+    border-radius: 5px;
+  }
+
+
+
+        </style>
+    
+    </head>
+
+    <body style="background-color: #c6d5e3;">
+        <header> 
+            <!-- place navbar here -->
+            <nav style="background-color:#e9bf7f";
+                class="navbar navbar-expand-sm navbar-light fixed-top" 
+            >
+                <div class="container-fluid">
+                    <a class="navbar-brand" href="#"> <img style="height: 70px;" src="img/Travel Trolley Bag Logo.png" alt="Vest"> </a>
+                    <button
+                        class="navbar-toggler d-lg-none"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#collapsibleNavId"
+                        aria-controls="collapsibleNavId"
+                        aria-expanded="false"
+                        aria-label="Toggle navigation"
+                    >
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="collapse navbar-collapse" id="collapsibleNavId">
+                        <ul class="navbar-nav ms-auto mt-2 mt-lg-0">
+                        
+                            <li class="nav-item">
+                                <a style="color: #9a0e0e; font-weight: 650;" class="nav-link" href="index.html">Home Page</a>
+                           
+                            <li class="nav-item">
+                                    <a style="color:#9a0e0e ; font-weight: 650;" class="nav-link" href="katalog.html">Price List</a>
+                                    <li class="nav-item">
+                                        <a style="color: #9a0e0e; font-weight: 650;" class="nav-link" href="payment.html">Payment</a>
+                                        <li class="nav-item">
+                                            <a style="color: #9a0e0e; font-weight: 650;" class="nav-link" href="location.html">Locations</a>
+                                            <li class="nav-item">
+                                                <a style="color: #9a0e0e; font-weight: 650;" class="nav-link" href="contact.html">Contact Us</a>   
+
+                            </li> 
+                            <li class="nav-item">
+                                <a style="color:#1f018a  ; font-weight: 650;" class="btn btn-outline-primary btn-rounded me-2" href="login.html">Log In & Sign Up</a>
+                            </li>
+                            
+                            
+            
+                            
+                        </ul>
+                       
+                        </form>
+                    </div>
+                </div>
+            </nav>
+        </header>
+        <main>
+           
+    <section class="hero" style="position: relative; display: flex; align-items: center; justify-content: center; height: 70vh; background-image: url('img/kpk.jpg'); background-size: cover; background-position: center;">
+        <div class="overlay" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background-color: rgba(0, 0, 0, 0.5);"></div>
+        <div class="hero-content" style="position: relative; text-align: center; color: white; z-index: 1;">
+            <h1 style="font-size: 5rem; margin-bottom: 20px; font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif; text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);">Vest Storage</h1>
+            <p id="slogan1" class="slogan" style="animation-delay: 6s;">Rent a locker safely with our website at festivals, city centers, beaches and wherever else you need.
+            </p>
+            <p id="slogan2" class="slogan" style="animation-delay: 6s;">Enjoy the comfort of your travels and shopping, free from burdens</p>
+            <p id="slogan3" class="slogan" style="animation-delay: 12s;">Your belongings, our responsibility anytime, anywhere.</p>
+        </div>
+    </section>
+    <section class="hakkimizda-vest">
+        <div class="container text-white">
+            <h2 style="background-color:#e9bf7f"> About Vest</h2>
+            <div class="row justify-content-center">
+                <div class="col-lg-4">
+                    <div class="ozellik" onmouseover="rotate(this)" onmouseout="unrotate(this)">
+                        <div class="on-yazi">
+                            <h3>Secure Storage</h3>
+                        </div>
+                        <div class="arka-plan">
+                            <p>Your belongings are kept safe and secure in our lockers.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="ozellik" onmouseover="rotate(this)" onmouseout="unrotate(this)">
+                        <div class="on-yazi">
+                            <h3>24/7 Access</h3>
+                        </div>
+                        <div class="arka-plan">
+                            <p>Access your locker anytime, day or night, at your convenience.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="ozellik" onmouseover="rotate(this)" onmouseout="unrotate(this)">
+                        <div class="on-yazi">
+                            <h3>Flexible Rental</h3>
+                        </div>
+                        <div class="arka-plan">
+                            <p>Rent lockers for hours, days, or even months, depending on your needs.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="ozellik" onmouseover="rotate(this)" onmouseout="unrotate(this)">
+                        <div class="on-yazi">
+                            <h3>Easy Reservation</h3>
+                        </div>
+                        <div class="arka-plan">
+                            <p>Quickly and easily reserve a locker online or through our mobile app.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="ozellik" onmouseover="rotate(this)" onmouseout="unrotate(this)">
+                        <div class="on-yazi">
+                            <h3>Location Convenience</h3>
+                        </div>
+                        <div class="arka-plan">
+                            <p>Our lockers are located in convenient spots, making them easy to access.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="ozellik" onmouseover="rotate(this)" onmouseout="unrotate(this)">
+                        <div class="on-yazi">
+                            <h3>Affordable Pricing</h3>
+                        </div>
+                        <div class="arka-plan">
+                            <p>Enjoy competitive pricing with no hidden fees or extra charges.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="user-guide">
+        <div class="container">
+          <h2 style="margin-bottom: 60px; color: #fefefe; background-color: #e9bf7f;">User Guide</h2>
+          <div class="adim" data-adim="Step 1">View Locker Locations</div>
+          <div class="adim" data-adim="Step 2">Select Locker and Rental Duration</div>
+          <div class="adim" data-adim="Step 3">Add Payment Details</div>
+          <div class="adim" data-adim="Step 4">Start Rental</div>
+          <div class="adim" data-adim="Step 5">Lock Your Items in the Locker</div>
+          <div class="adim" data-adim="Step 6">Retrieve Your Items</div>
+          <div class="adim" data-adim="Step 7">Automatic Extension and Charges</div>
+        </div>
+      </section>
+      
+    
+   
+      
+      
+
+
+
+
+        </main>
+        <footer>
+            <!-- place footer here -->
+            <footer class="rounded text-center mt-5 fixed-bottom" style="background-color: #feebc6f3 ;" id="footer">
+                <div class="footer-logo text-center mt-1"><img width="30px" src="img/Travel Trolley Bag Logo.png" alt=""></div>
+            
+                <div class="copyright text-center">
+                  Designed by Tuğba Aslandere &copy; Copyright <strong><span>VEST</span></strong>. All Rights Reserved
+              </div>
+            </footer>
+        </footer>
+        <!-- Bootstrap JavaScript Libraries -->
+        <script
+            src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+            integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
+            crossorigin="anonymous"
+        ></script>
+
+        <script
+            src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.min.js"
+            integrity="sha384-BBtl+eGJRgqQAUMxJ7pMwbEyER4l1g+O15P+16Ep7Q9Q+zqX6gSbd85u4mG4QzX+"
+            crossorigin="anonymous"
+        ></script>
+        <script>
+            const slogans = document.querySelectorAll('.slogan');
+            let currentSlogan = 0;
+    
+            function showSlogan(index) {
+                slogans.forEach((slogan, i) => {
+                    slogan.style.display = i === index ? 'block' : 'none';
+                });
+            }
+    
+            function cycleSlogans() {
+                showSlogan(currentSlogan);
+                currentSlogan = (currentSlogan + 1) % slogans.length;
+            }
+    
+            setInterval(cycleSlogans, 6000); 
+            cycleSlogans();
+
+            function rotate(element) {
+        var onYazi = element.querySelector(".on-yazi");
+        var arkaPlan = element.querySelector(".arka-plan");
+        onYazi.style.transform = 'rotateY(180deg)';
+        arkaPlan.style.transform = 'rotateY(0)';
+    }
+
+    function unrotate(element) {
+        var onYazi = element.querySelector(".on-yazi");
+        var arkaPlan = element.querySelector(".arka-plan");
+        onYazi.style.transform = 'rotateY(0)';
+        arkaPlan.style.transform = 'rotateY(180deg)';
+    }
+    
+
+        </script>
+    </body>
+    </html>
+

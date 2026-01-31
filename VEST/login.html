@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <title>Title</title>
+    <!-- Required meta tags -->
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, shrink-to-fit=no"
+    />
+
+    <!-- Bootstrap CSS v5.2.1 -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN"
+      crossorigin="anonymous"
+    />
+    <style>
+      .form-container {
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          height: 100vh;
+          gap: 40px;
+      }
+      .form-box {
+          flex: 1;
+          max-width: 400px;
+          padding: 20px;
+          border: 1px solid #ddd;
+          border-radius: 5px;
+          background-color: #f8f9fa;
+          margin: 0 20px;
+      }
+      .form-box h3 {
+          margin-bottom: 20px;
+          text-align: center;
+          font-size: 1.5em;
+          color: #333;
+      }
+      .form-box form {
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+      }
+      .form-box form .form-control {
+          margin-bottom: 10px;
+      }
+      .form-box form button {
+          width: 100%;
+       
+      }
+  </style>
+
+
+
+  </head>
+
+  <body>
+    <header>
+      <!-- place navbar here -->
+      <nav style="background-color:#e9bf7f;"
+                class="navbar navbar-expand-sm navbar-light fixed-top" 
+            >
+                <div class="container-fluid">
+                    <a class="navbar-brand" href="#"> <img style="height: 70px;" src="img/Travel Trolley Bag Logo.png" alt="Vest"> </a>
+                    <button
+                        class="navbar-toggler d-lg-none"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#collapsibleNavId"
+                        aria-controls="collapsibleNavId"
+                        aria-expanded="false"
+                        aria-label="Toggle navigation"
+                    >
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="collapse navbar-collapse" id="collapsibleNavId">
+                        <ul class="navbar-nav ms-auto mt-2 mt-lg-0">
+                        
+                            <li class="nav-item">
+                                <a style="color: #9a0e0e; font-weight: 650;" class="nav-link" href="index.html">Home Page</a>
+                           
+                            <li class="nav-item">
+                                    <a style="color:#9a0e0e ; font-weight: 650;" class="nav-link" href="katalog.html">Price List</a>
+                                    <li class="nav-item">
+                                        <a style="color: #9a0e0e; font-weight: 650;" class="nav-link" href="payment.html">Payment</a>
+                                        <li class="nav-item">
+                                            <a style="color: #9a0e0e; font-weight: 650;" class="nav-link" href="location.html">Locations</a>
+                                            <li class="nav-item">
+                                                <a style="color: #9a0e0e; font-weight: 650;" class="nav-link" href="contact.html">Contact Us</a>   
+
+                            </li> 
+                            <li class="nav-item">
+                                <a style="color:#1f018a  ; font-weight: 650;" class="btn btn-outline-primary btn-rounded me-2" href="login.html" id="logInSignUpBtn">Log In & Sign Up</a>
+                            </li>
+                            
+          
+                            
+            
+                            
+                        </ul>
+                       
+                        </form>
+                    </div>
+                </div>
+            </nav>
+    </header>
+
+    <main style="background-image: url(img/Locksafe_Schliessfaecher_LockTec\ \(1\).jpg); background-size: cover; background-position: center;">
+      <div class="container form-container">
+        <div style="height: 400px;" class="form-box" id="kayitOlBox">
+            <h3>Welcome! If you don't have an account, please sign up</h3>
+            <form id="kayitOlForm">
+                <input type="text" class="form-control" id="kayitAd" placeholder="First Name" required>
+                <input type="text" class="form-control" id="kayitSoyad" placeholder="Last Name" required>
+                <input type="email" class="form-control" id="kayitEmail" placeholder="Email address" required>
+                <input type="password" class="form-control" id="kayitSifre" placeholder="Password" required>
+                <button style="margin-top: 15px;" type="submit" class="btn btn-primary">Sign Up</button>
+            </form>
+        </div>
+        <div style="height: 400px;" class="form-box" id="girisYapBox">
+            <h3>Welcome back! <br> If you already have an account, please log in to proceed with your rental process</h3>
+            <form id="girisYapForm">
+                <input type="email" class="form-control" id="girisEmail" placeholder="Email address" required>
+                <input type="password" class="form-control" id="girisSifre" placeholder="Password" required>
+                <button style="margin-top: 55px;" type="submit" class="btn btn-primary">Log In</button>
+            </form>
+        </div>
+    </div>
+
+
+
+    </main>
+    <footer>
+      <!-- place footer here -->
+      <footer class="rounded text-center mt-5 fixed-bottom" style="background-color: #feebc6;" id="footer">
+        <div class="footer-logo text-center mt-1"><img width="30px" src="img/Travel Trolley Bag Logo.png" alt=""></div>
+    
+        <div class="copyright text-center">
+          Designed by Tuğba Aslandere &copy; Copyright <strong><span>VEST</span></strong>. All Rights Reserved
+      </div>
+    </footer>
+    </footer>
+    <!-- Bootstrap JavaScript Libraries -->
+    <script
+      src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+      integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
+      crossorigin="anonymous"
+    ></script>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.min.js"
+      integrity="sha384-BBtl+eGJRgqQAUMxJ7pMwbEyER4l1g+O15P+16Ep7Q9Q+zqX6gSbd85u4mG4QzX+"
+      crossorigin="anonymous"
+    ></script>
+    <script>
+      document.addEventListener('DOMContentLoaded', () => {
+          const kayitOlForm = document.getElementById('kayitOlForm');
+          const girisYapForm = document.getElementById('girisYapForm');
+
+          kayitOlForm.addEventListener('submit', (e) => {
+              e.preventDefault();
+              const ad = document.getElementById('kayitAd').value;
+              const soyad = document.getElementById('kayitSoyad').value;
+              const email = document.getElementById('kayitEmail').value;
+              const password = document.getElementById('kayitSifre').value;
+
+              if (validateEmail(email) && validatePassword(password) && validateName(ad) && validateName(soyad)) {
+                  alert('Signed up successfully!');
+                  localStorage.setItem('signedUp', true);
+              } else {
+                  alert('Invalid input. Please check your details.');
+              }
+          });
+
+          girisYapForm.addEventListener('submit', (e) => {
+              e.preventDefault();
+              const email = document.getElementById('girisEmail').value;
+              const password = document.getElementById('girisSifre').value;
+
+              if (validateEmail(email) && validatePassword(password)) {
+                  alert('Logged in successfully!');
+                  localStorage.setItem('loggedIn', true);
+              } else {
+                  alert('Invalid email or password');
+              }
+          });
+
+          function validateEmail(email) {
+              const re = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+              return re.test(String(email).toLowerCase());
+          }
+
+          function validatePassword(password) {
+              return password.length >= 6;
+          }
+
+          function validateName(name) {
+              return name.length > 0;
+          }
+      });
+  </script>
+
+  </body>
+</html>
